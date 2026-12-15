@@ -1,194 +1,194 @@
 {
- "version": 1,
+ "version": 2,
  "clips": [
-  {
-   "name": "coffee",
-   "file": "coffee.bin",
-   "frames": 111,
-   "seconds": 9.2,
-   "bytes": 784381
-  },
-  {
-   "name": "couch",
-   "file": "couch.bin",
-   "frames": 192,
-   "seconds": 16.0,
-   "bytes": 1447347
-  },
-  {
-   "name": "dog",
-   "file": "dog.bin",
-   "frames": 180,
-   "seconds": 15.0,
-   "bytes": 1376538
-  },
   {
    "name": "bow",
    "file": "bow.bin",
    "frames": 81,
    "seconds": 6.8,
-   "bytes": 561042
+   "bytes": 615560
   },
   {
    "name": "celebrate",
    "file": "celebrate.bin",
    "frames": 81,
    "seconds": 6.8,
-   "bytes": 535127
+   "bytes": 596876
+  },
+  {
+   "name": "coffee",
+   "file": "coffee.bin",
+   "frames": 118,
+   "seconds": 9.8,
+   "bytes": 892330
+  },
+  {
+   "name": "couch",
+   "file": "couch.bin",
+   "frames": 207,
+   "seconds": 17.2,
+   "bytes": 1678258
+  },
+  {
+   "name": "dog",
+   "file": "dog.bin",
+   "frames": 197,
+   "seconds": 16.4,
+   "bytes": 1640356
   },
   {
    "name": "e_goodnight",
    "file": "e_goodnight.bin",
    "frames": 82,
    "seconds": 6.8,
-   "bytes": 552182
+   "bytes": 598995
   },
   {
    "name": "jog",
    "file": "jog.bin",
    "frames": 122,
    "seconds": 10.2,
-   "bytes": 705195
+   "bytes": 759828
   },
   {
    "name": "kisses",
    "file": "kisses.bin",
    "frames": 81,
    "seconds": 6.8,
-   "bytes": 550421
+   "bytes": 609127
   },
   {
    "name": "e_lights",
    "file": "e_lights.bin",
    "frames": 130,
    "seconds": 10.8,
-   "bytes": 645218
+   "bytes": 696080
   },
   {
    "name": "m_goodmorning",
    "file": "m_goodmorning.bin",
    "frames": 98,
    "seconds": 8.2,
-   "bytes": 672182
+   "bytes": 738163
   },
   {
    "name": "moonwalk",
    "file": "moonwalk.bin",
    "frames": 110,
    "seconds": 9.2,
-   "bytes": 718368
+   "bytes": 785806
   },
   {
    "name": "pace",
    "file": "pace.bin",
    "frames": 128,
    "seconds": 10.7,
-   "bytes": 860891
+   "bytes": 950943
   },
   {
    "name": "passby",
    "file": "passby.bin",
    "frames": 134,
    "seconds": 11.2,
-   "bytes": 746041
+   "bytes": 812597
   },
   {
    "name": "peekside",
    "file": "peekside.bin",
    "frames": 116,
    "seconds": 9.7,
-   "bytes": 612258
+   "bytes": 655064
   },
   {
    "name": "robotdance",
    "file": "robotdance.bin",
    "frames": 92,
    "seconds": 7.7,
-   "bytes": 622650
+   "bytes": 686019
   },
   {
    "name": "search",
    "file": "search.bin",
-   "frames": 122,
-   "seconds": 10.2,
-   "bytes": 792192
+   "frames": 168,
+   "seconds": 14.0,
+   "bytes": 1103554
   },
   {
    "name": "sing",
    "file": "sing.bin",
    "frames": 104,
    "seconds": 8.7,
-   "bytes": 688721
+   "bytes": 768034
   },
   {
    "name": "sneak",
    "file": "sneak.bin",
    "frames": 134,
    "seconds": 11.2,
-   "bytes": 771614
+   "bytes": 830677
   },
   {
    "name": "spin",
    "file": "spin.bin",
    "frames": 81,
    "seconds": 6.8,
-   "bytes": 502255
+   "bytes": 547214
   },
   {
    "name": "squats",
    "file": "squats.bin",
    "frames": 104,
    "seconds": 8.7,
-   "bytes": 673190
+   "bytes": 748426
   },
   {
    "name": "startle",
    "file": "startle.bin",
    "frames": 81,
    "seconds": 6.8,
-   "bytes": 524157
+   "bytes": 571712
   },
   {
    "name": "dance",
    "file": "dance.bin",
    "frames": 67,
    "seconds": 5.6,
-   "bytes": 438958
+   "bytes": 474176
   },
   {
    "name": "happyhop",
    "file": "happyhop.bin",
    "frames": 36,
    "seconds": 3.0,
-   "bytes": 226141
+   "bytes": 243428
   },
   {
    "name": "stretch",
    "file": "stretch.bin",
    "frames": 41,
    "seconds": 3.4,
-   "bytes": 258397
+   "bytes": 277391
   },
   {
    "name": "walkabout",
    "file": "walkabout.bin",
    "frames": 108,
    "seconds": 9.0,
-   "bytes": 570896
+   "bytes": 611633
   },
   {
    "name": "wave",
    "file": "wave.bin",
    "frames": 58,
    "seconds": 4.8,
-   "bytes": 400917
+   "bytes": 437893
   },
   {
    "name": "trip",
    "file": "trip.bin",
    "frames": 104,
    "seconds": 8.7,
-   "bytes": 680472
+   "bytes": 744189
   }
  ]
 }
