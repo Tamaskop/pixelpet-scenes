@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "clips": [
+  {
+   "name": "coffee",
+   "file": "coffee.bin",
+   "frames": 111,
+   "seconds": 9.2,
+   "bytes": 784381
+  },
+  {
+   "name": "couch",
+   "file": "couch.bin",
+   "frames": 192,
+   "seconds": 16.0,
+   "bytes": 1447347
+  },
+  {
+   "name": "dog",
+   "file": "dog.bin",
+   "frames": 180,
+   "seconds": 15.0,
+   "bytes": 1376538
+  },
+  {
+   "name": "dance",
+   "file": "dance.bin",
+   "frames": 48,
+   "seconds": 4.0,
+   "bytes": 328664
+  },
+  {
+   "name": "wave",
+   "file": "wave.bin",
+   "frames": 42,
+   "seconds": 3.5,
+   "bytes": 313370
+  },
+  {
+   "name": "stretch",
+   "file": "stretch.bin",
+   "frames": 36,
+   "seconds": 3.0,
+   "bytes": 239401
+  },
+  {
+   "name": "happyhop",
+   "file": "happyhop.bin",
+   "frames": 24,
+   "seconds": 2.0,
+   "bytes": 160495
+  },
+  {
+   "name": "walkabout",
+   "file": "walkabout.bin",
+   "frames": 60,
+   "seconds": 5.0,
+   "bytes": 276734
+  }
+ ]
+}
