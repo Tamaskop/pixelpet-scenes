@@ -23,39 +23,172 @@
    "bytes": 1376538
   },
   {
+   "name": "bow",
+   "file": "bow.bin",
+   "frames": 81,
+   "seconds": 6.8,
+   "bytes": 561042
+  },
+  {
+   "name": "celebrate",
+   "file": "celebrate.bin",
+   "frames": 81,
+   "seconds": 6.8,
+   "bytes": 535127
+  },
+  {
+   "name": "e_goodnight",
+   "file": "e_goodnight.bin",
+   "frames": 82,
+   "seconds": 6.8,
+   "bytes": 552182
+  },
+  {
+   "name": "jog",
+   "file": "jog.bin",
+   "frames": 122,
+   "seconds": 10.2,
+   "bytes": 705195
+  },
+  {
+   "name": "kisses",
+   "file": "kisses.bin",
+   "frames": 81,
+   "seconds": 6.8,
+   "bytes": 550421
+  },
+  {
+   "name": "e_lights",
+   "file": "e_lights.bin",
+   "frames": 130,
+   "seconds": 10.8,
+   "bytes": 645218
+  },
+  {
+   "name": "m_goodmorning",
+   "file": "m_goodmorning.bin",
+   "frames": 98,
+   "seconds": 8.2,
+   "bytes": 672182
+  },
+  {
+   "name": "moonwalk",
+   "file": "moonwalk.bin",
+   "frames": 110,
+   "seconds": 9.2,
+   "bytes": 718368
+  },
+  {
+   "name": "pace",
+   "file": "pace.bin",
+   "frames": 128,
+   "seconds": 10.7,
+   "bytes": 860891
+  },
+  {
+   "name": "passby",
+   "file": "passby.bin",
+   "frames": 134,
+   "seconds": 11.2,
+   "bytes": 746041
+  },
+  {
+   "name": "peekside",
+   "file": "peekside.bin",
+   "frames": 116,
+   "seconds": 9.7,
+   "bytes": 612258
+  },
+  {
+   "name": "robotdance",
+   "file": "robotdance.bin",
+   "frames": 92,
+   "seconds": 7.7,
+   "bytes": 622650
+  },
+  {
+   "name": "search",
+   "file": "search.bin",
+   "frames": 122,
+   "seconds": 10.2,
+   "bytes": 792192
+  },
+  {
+   "name": "sing",
+   "file": "sing.bin",
+   "frames": 104,
+   "seconds": 8.7,
+   "bytes": 688721
+  },
+  {
+   "name": "sneak",
+   "file": "sneak.bin",
+   "frames": 134,
+   "seconds": 11.2,
+   "bytes": 771614
+  },
+  {
+   "name": "spin",
+   "file": "spin.bin",
+   "frames": 81,
+   "seconds": 6.8,
+   "bytes": 502255
+  },
+  {
+   "name": "squats",
+   "file": "squats.bin",
+   "frames": 104,
+   "seconds": 8.7,
+   "bytes": 673190
+  },
+  {
+   "name": "startle",
+   "file": "startle.bin",
+   "frames": 81,
+   "seconds": 6.8,
+   "bytes": 524157
+  },
+  {
    "name": "dance",
    "file": "dance.bin",
-   "frames": 48,
-   "seconds": 4.0,
-   "bytes": 328664
-  },
-  {
-   "name": "wave",
-   "file": "wave.bin",
-   "frames": 42,
-   "seconds": 3.5,
-   "bytes": 313370
-  },
-  {
-   "name": "stretch",
-   "file": "stretch.bin",
-   "frames": 36,
-   "seconds": 3.0,
-   "bytes": 239401
+   "frames": 67,
+   "seconds": 5.6,
+   "bytes": 438958
   },
   {
    "name": "happyhop",
    "file": "happyhop.bin",
-   "frames": 24,
-   "seconds": 2.0,
-   "bytes": 160495
+   "frames": 36,
+   "seconds": 3.0,
+   "bytes": 226141
+  },
+  {
+   "name": "stretch",
+   "file": "stretch.bin",
+   "frames": 41,
+   "seconds": 3.4,
+   "bytes": 258397
   },
   {
    "name": "walkabout",
    "file": "walkabout.bin",
-   "frames": 60,
-   "seconds": 5.0,
-   "bytes": 276734
+   "frames": 108,
+   "seconds": 9.0,
+   "bytes": 570896
+  },
+  {
+   "name": "wave",
+   "file": "wave.bin",
+   "frames": 58,
+   "seconds": 4.8,
+   "bytes": 400917
+  },
+  {
+   "name": "trip",
+   "file": "trip.bin",
+   "frames": 104,
+   "seconds": 8.7,
+   "bytes": 680472
   }
  ]
 }
